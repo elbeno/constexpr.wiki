@@ -1,4 +1,4 @@
-# Blog postts
+# Blog posts
 * http://www.elbeno.com/blog/?p=1206
 * http://www.elbeno.com/blog/?p=1211
 * http://www.elbeno.com/blog/?p=1245
